@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-from-scratch-lab"
+version = "0.3.0"
+description = "From dynamic programming to policy gradients, PPO and small language models"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+report = ["matplotlib>=3.8,<4"]
+reference = ["gymnasium==1.2.2"]
+pg = ["torch>=2.4,<3", "gymnasium[classic-control]==1.2.2", "box2d-py==2.3.5"]
+
+[project.scripts]
+rl-lab = "rl_lab.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["rl_lab*"]

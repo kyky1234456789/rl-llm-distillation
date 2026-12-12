@@ -1,0 +1,11 @@
+{
+  "environment_ids": ["Acrobot-v1", "Pendulum-v1", "LunarLander-v3"],
+  "methods": ["reinforce", "ac", "a2c", "ppo", "ppo_no_gae"],
+  "seeds": [1, 2, 3],
+  "steps_per_run": 100000,
+  "validation_interval": 25000,
+  "validation_episodes": 10,
+  "final_test_episodes": 50,
+  "stochastic_test_episodes": 20,
+  "notes": "ppo_no_gae keeps PPO unchanged except lambda=0. All final checkpoints are reported; no best-checkpoint selection."
+}
